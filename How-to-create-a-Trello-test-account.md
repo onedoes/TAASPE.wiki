@@ -6,5 +6,6 @@
 1. Open https://trello.com/signup
 1. Fill the form with fake info (pwd included)
 1. Create the account
+1. Consult mailinator to confirm the account !
 1. Send yourself a mail with the fake user/pwd and for what you created it so you don't forget :)
 1. **Enjoy**
